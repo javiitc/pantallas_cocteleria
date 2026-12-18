@@ -29,6 +29,14 @@
             android:label="@string/title_activity_recetas"
             android:theme="@style/Theme.Pantallas_cocteleria"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".DetalleActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".NuevaRecetaActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
